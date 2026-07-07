@@ -1,0 +1,41 @@
+[
+  {
+    "_comment": "Feature order must match FEATURE_NAMES in explainer.py exactly:",
+    "_features": [
+      "failed_login_count", "successful_login_count", "port_scan_count",
+      "privilege_esc_count", "new_file_count", "deleted_file_count",
+      "unique_src_ips", "unique_dst_ports", "unique_rule_ids", "unique_agents",
+      "time_span_seconds", "avg_alert_level", "total_alert_count",
+      "same_ip_repeated", "outbound_connection_count", "dns_query_count",
+      "process_spawn_count", "config_change_count", "lateral_movement_count",
+      "exfil_volume_mb"
+    ],
+    "features": [0,1,0,0,0,0,1,1,1,1,300,3,1,0,0,0,0,0,0,0],
+    "label": 0
+  },
+  {"features":[1,1,0,0,0,0,1,1,1,1,10,3,2,1,0,0,0,0,0,0],"label":0},
+  {"features":[0,2,0,0,0,0,2,2,2,2,600,3,4,0,0,0,0,0,0,0],"label":0},
+  {"features":[2,1,0,0,0,0,1,1,1,1,20,4,3,1,0,0,0,0,0,0],"label":0},
+  {"features":[0,0,0,0,1,0,1,1,1,1,100,3,1,0,0,0,0,0,0,0],"label":0},
+  {"features":[0,1,0,1,0,0,1,1,2,1,200,4,2,0,0,0,0,0,0,0],"label":0},
+  {"features":[0,0,0,0,0,0,3,3,2,1,900,3,5,0,0,0,0,0,0,0],"label":0},
+  {"features":[8,0,0,0,0,0,1,1,1,1,60,6,8,1,0,0,0,0,0,0],"label":1},
+  {"features":[12,0,0,0,0,0,1,1,1,1,45,7,12,1,0,0,0,0,0,0],"label":1},
+  {"features":[6,0,0,0,0,0,1,1,1,1,30,6,6,1,0,0,0,0,0,0],"label":1},
+  {"features":[6,1,0,0,0,0,1,1,2,1,60,7,7,1,0,0,0,0,0,0],"label":1},
+  {"features":[0,0,3,0,0,0,1,8,1,1,10,6,3,1,0,0,0,0,0,0],"label":1},
+  {"features":[0,0,5,0,0,0,1,15,1,1,15,6,5,1,0,0,0,0,0,0],"label":1},
+  {"features":[4,0,2,0,0,0,1,6,2,1,120,7,6,1,0,0,0,0,0,0],"label":1},
+  {"features":[0,1,0,1,0,0,1,1,2,1,30,8,2,0,0,0,2,0,0,0],"label":1},
+  {"features":[1,1,0,2,0,0,1,1,3,1,60,9,4,1,0,0,3,1,0,0],"label":1},
+  {"features":[0,1,0,0,2,0,1,1,2,1,20,7,3,0,0,0,1,0,0,0],"label":1},
+  {"features":[0,1,0,0,3,1,1,1,2,1,30,8,4,0,0,0,2,0,0,0],"label":1},
+  {"features":[10,0,0,0,0,0,5,1,1,1,60,6,10,0,0,0,0,0,0,0],"label":1},
+  {"features":[15,0,0,0,0,0,8,2,1,1,90,7,15,0,0,0,0,0,0,0],"label":1},
+  {"features":[0,1,0,0,0,0,1,3,3,1,3600,5,20,0,12,8,0,0,0,50],"label":1},
+  {"features":[0,1,0,0,0,0,1,2,3,1,7200,5,30,0,20,15,0,0,0,120],"label":1},
+  {"features":[2,1,0,0,0,0,3,2,4,3,1800,7,15,0,5,0,3,0,4,0],"label":1},
+  {"features":[3,2,0,0,0,0,4,3,5,4,3600,8,20,0,8,0,4,1,6,0],"label":1},
+  {"features":[0,1,0,0,0,1,1,1,3,1,300,7,5,0,0,0,0,3,0,0],"label":1},
+  {"features":[0,1,0,0,1,2,1,1,4,1,600,8,7,0,0,0,1,5,0,0],"label":1}
+]

@@ -1,0 +1,30 @@
+# Environment / secrets
+.env
+.env.*
+*.env
+secrets.json
+config.local.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Databases / local data
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Logs
+*.log
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+reports/
+debug_rules.py
